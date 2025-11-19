@@ -9,6 +9,7 @@ const rl = readline.createInterface({
 let todoList = [];
 
 function showMenu() {
+    console.log('************************');
     console.log('\nTodo List Application');
     console.log('1. View Todo List');
     console.log('2. Add Todo Item');
@@ -16,6 +17,7 @@ function showMenu() {
     console.log('4. Edit Todo Item');
     console.log('5. Edit Todo Item1 ');
     console.log('6. Exit');
+    console.log('************************');
     rl.question('Choose an option: ', handleMenu);
 }
 
