@@ -66,6 +66,7 @@ function addTodoItem() {
 }
 
 function removeTodoItem() {
+    // readline is node module to take input from user
     rl.question('Enter the number of the item to remove: ', (number) => {
         const index = parseInt(number.trim()) - 1;
         if (index >= 0 && index < todoList.length) {
