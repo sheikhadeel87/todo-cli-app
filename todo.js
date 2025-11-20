@@ -44,7 +44,7 @@ function handleMenu(option) {
             showMenu();
     }
 }
-
+// refactoring viewTodoList function
 function viewTodoList() {
     console.log('\nYour Todo List:');
     if (todoList.length === 0) {
@@ -66,6 +66,7 @@ function addTodoItem() {
 }
 
 function removeTodoItem() {
+    // readline is node 
     rl.question('Enter the number of the item to remove: ', (number) => {
         const index = parseInt(number.trim()) - 1;
         if (index >= 0 && index < todoList.length) {
